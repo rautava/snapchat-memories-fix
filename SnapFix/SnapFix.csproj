@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <!-- Assembly Information -->
+    <AssemblyTitle>SnapFix</AssemblyTitle>
+    <Product>SnapFix - JFIF File Extension Fixer</Product>
+    <Company>SnapFix</Company>
+    <Copyright>Copyright © 2025 rautava</Copyright>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Description>Detects and renames extensionless JFIF image files</Description>
+  </PropertyGroup>
+
+</Project>
